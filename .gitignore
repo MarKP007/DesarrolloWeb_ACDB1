@@ -1,0 +1,9 @@
+# IDE
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs / temporales
+*.log
